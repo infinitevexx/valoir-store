@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>VALOIR | Beyond the Ordinary</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body id="Home">
+    <header class="header">
+
+
+        <nav class="navbar">
+            <div class="logo">VALOIR</div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#Home">Home</a>
+                <a href="#Collections">Collections</a>
+                <a href="#Women">Women</a>
+                <a href="#Men">Men</a>
+            </div>
+            <div class="nav-actions">
+                <button id="searchBtn">Search</button>
+                <button id="cartBtn">Cart</button>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <p>AUTUMN WINTER 2026</p>
+            <h1>BEYOND THE ORDINARY.</h1>
+            <P>Timeless design. Uncompromising quality.</P>
+
+            <button class="hero-btn">Explore Collection</button>
+        </div>
+    </section>
+
+    <section class=collections id="Collections">
+        <h2 class="reveal" THE COLLECTIONS></h2>
+        <div class="collections-grid">
+            <div class="collection-card reveal">
+                <img src="images/women.png" alt="Women's collection">
+                <h3>WOMEN</h3>
+                <a href="#Women">Explore Collection</a>
+            </div>
+            <div class="collection-card reveal">
+                <img src="images/men.png" alt="Men's collection">
+                <h3>MEN</h3>
+                <a href="#Men">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+    <section class="products" id="Products">
+        <h2 class="reveal" NEW ARRIVALS></h2>
+        <p>Discover the latest pieces from VALOIR.</p>
+        <div class="search-container" id="searchContainer">
+            <input type="search" id="searchInput" placeholder="Search products...">
+        </div>
+        <div class="product-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+        </div>
+
+        <p id="noResults" style="display: none;">No products found.</p>
+        <div class="products-grid">
+            <div class="product-card reveal" data-category="women">
+                <img src="images/leather jacket.jpg" alt="Leather Jacket">
+                <h3>Leather Jacket</h3>
+                <p>€189.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="women">
+                <img src="images/tailored-vest.jpg" alt="Tailored Vest">
+                <h3>Tailored Vest</h3>
+                <p>€89.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="women">
+                <img src="images/leather-trousers.jpg" alt="Leather Trousers">
+                <h3>Leather Trousers</h3>
+                <p>€129.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="women">
+                <img src="images/Leather Handbag.jpg" alt="Leather Handbag">
+                <h3>Leather Handbag</h3>
+                <p>€149.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="men">
+                <img src="images/Wool Peacoat.jpg" alt="Wool Peacoat">
+                <h3>Wool Peacoat</h3>
+                <p>€249.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="men">
+                <img src="images/Cashmere Sweater.jpg" alt="Cashmere Sweater">
+                <h3>Cashmere Sweater</h3>
+                <p>€119.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="men">
+                <img src="images/jeans.jpg" alt="Vintage Denim">
+                <h3>Vintage Denim</h3>
+                <p>€99.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card reveal" data-category="men">
+                <img src="images/sneakers.jpg" alt="Suede Sneakers">
+                <h3>Suede Sneakers</h3>
+                <p>€139.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer reveal">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>VALOIR</h2>
+                <p>Beyond the Ordinary.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>EXPLORE</h3>
+                <a href="#Home">Home</a>
+                <a href="#Collections">Collections</a>
+                <a href="#Women">Women</a>
+                <a href="#Men">Men</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>CONTACT</h3>
+                <p>contact@valoir.example</p>
+                <p>Milan, Italy</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VALOIR. All rights reserved.</p>
+            <p>Concept Store — Portfolio Project</p>
+        </div>
+
+    </footer>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>SHOPPING BAG</h2>
+            <button id="closeCart">×</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+            <p>Total: <span id="cartTotal">€0.00</span></p>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
